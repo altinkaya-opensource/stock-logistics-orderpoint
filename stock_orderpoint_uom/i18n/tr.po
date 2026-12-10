@@ -25,6 +25,8 @@ msgid ""
 "At least one reordering rule for this product has a different Procurement "
 "unit of measure category."
 msgstr ""
+"Bu ürünün en az bir yeniden sipariş kuralı farklı bir tedarik ölçü birimi "
+"kategorisi kullanıyor."
 
 #. module: stock_orderpoint_uom
 #: code:addons/stock_orderpoint_uom/models/stock_warehouse_orderpoint.py:0
@@ -37,7 +39,7 @@ msgstr ""
 #. module: stock_orderpoint_uom
 #: model:ir.model,name:stock_orderpoint_uom.model_stock_warehouse_orderpoint
 msgid "Minimum Inventory Rule"
-msgstr ""
+msgstr "Yeniden Sipariş Kuralı"
 
 #. module: stock_orderpoint_uom
 #: model:ir.model,name:stock_orderpoint_uom.model_procurement_group
